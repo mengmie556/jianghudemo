@@ -1,0 +1,2 @@
+# jianghudemo
+一款简单的基于openspec工作流建造的游戏demo
